@@ -20,7 +20,7 @@ int main()
         glClearColor(0.2f, 0.3f, 0.3f, 1.0f); // Цвет фона
         glClear(GL_COLOR_BUFFER_BIT); // Очистка буфера цвета
 
-        // c) Отрисовка нового кадра (пример: треугольник)
+        // c) Отрисовка нового кадра для треугольника
         glBegin(GL_TRIANGLES);
         glVertex2f(0.0, 0.5); glColor3f(0.0, 1.0, 0.0);
         glVertex2f(-0.5, -0.5);
